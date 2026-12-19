@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fileorganizer — sort a folder into category subfolders by extension.
+"""fileorganizer, sort a folder into category subfolders by extension.
 
 Dry-run by default: it prints the plan and moves nothing. Pass --apply to
 actually move files. Existing destination files are never overwritten
@@ -72,7 +72,7 @@ def main(argv=None):
         rel = os.path.relpath(dst, args.directory)
         print(f"{'moved' if args.apply else 'would move'}: {os.path.basename(src)} -> {rel}")
     if not args.apply:
-        print("(dry run — pass --apply to move)")
+        print("(dry run, pass --apply to move)")
     return 0
 
 
